@@ -45,6 +45,15 @@ Group Github: [https://github.com/Networked-System-and-Security-Group](https://g
 ## Publications ([Google Scholar](https://scholar.google.com/citations?user=fv-p85gAAAAJ&hl=zh-CN))
 (# indicates that I am the corresponding author)
 #### Selected Publications
+45. Jinyi Xia, __Menghao Zhang#__, Mingyu Yan, Jiaquan Yi, Xiaolong Xiang, Shucan Yang, Jianhao Fu, Fakang Wang, Xiaohe Hu, Renyu Yang, Chunming Hu.
+FTCCL: Efficient Network Failure Recovery for LLM Training via Process Decoupling.
+In the 46th IEEE International Conference on Computer Communications (**INFOCOM**), Honolulu, Hawaii, USA, May 24-27, 2027 (*<font color='red'>CCF-A</font>, full paper acceptance ratio: 400/2388=16.8%*)
+44. Haotian Deng, Xuebin Song, __Menghao Zhang#__, Yuan Yang, Junhao Dong.
+Towards Optimal Execution Plan for Cross-DC LLM Training.
+In the 46th IEEE International Conference on Computer Communications (**INFOCOM**), Honolulu, Hawaii, USA, May 24-27, 2027 (*<font color='red'>CCF-A</font>, full paper acceptance ratio: 400/2388=16.8%*)
+43. Yucheng Li, __Menghao Zhang#__, Jingyuan Zhu, Zeqi Lai, Jian Xu, Tianyu Wo, Chunming Hu.
+SATDISSEM: An Autonomous, State-Aware Large File Dissemination Mechanism in Satellite Network.
+In the 46th IEEE International Conference on Computer Communications (**INFOCOM**), Honolulu, Hawaii, USA, May 24-27, 2027 (*<font color='red'>CCF-A</font>, full paper acceptance ratio: 400/2388=16.8%*)
 42. Yuxuan Chen, __Menghao Zhang#__, Jingyuan Zhu, Yuan Yang, Xiao Li, Fangzheng Jiao, Shicheng Wang, Chunming Hu, Mingwei Xu.
 [Vedrfolnir: Diagnosing RDMA Network Performance Anomalies in Collective Communications](./papers/TON2026-Vedrfolnir.pdf).
 In IEEE/ACM Transactions on Networking (**TON**), vol. 34, pp. 7981-7994, October 2026 (*<font color='red'>CCF-A</font>, SCI Impact Factor 3.315, top journal in Computer Networks*) [[code](https://github.com/Networked-System-and-Security-Group/Vedrfolnir/tree/TON26)]
@@ -55,7 +64,7 @@ In IEEE/ACM Transactions on Networking (**TON**), vol. 34, pp. 7848-7863, Octobe
 [VenusRL: A Fully Disaggregated Agentic RL System with Priority Scheduling and Scalable Interaction](https://arxiv.org/pdf/2610.03286).
 arXiv preprint arXiv:2610.03286, October 2, 2026
 39. Yihui Zhang, Tianyu Wo, Jinghao Wang, Xiaoyang Sun, __Menghao Zhang__, Cangzhou Yuan, Li Li, Chunming Hu, Albert Y. Zomaya, Renyu Yang.
-Laplace: Predictive Sandbox Orchestration for LLM Agents.
+[Laplace: Predictive Sandbox Orchestration for LLM Agents](./papers/SoCC2026-Laplace.pdf).
 In the 17th edition of the annual ACM Symposium on Cloud Computing (**SoCC**), Singapore, November 18-20, 2026 (*CCF-B, full paper acceptance ratio: 78/368=21.2%*)
 38. Yuezheng Liu, __Menghao Zhang#__, Xuebin Song, Juner Shen, Chunming Hu, Xudong Liu.
 [Towards High-Throughput Collective Communication via Harnessing PCIe and Dedicated Interconnects](./papers/ATC2026-HyLink.pdf).
@@ -243,7 +252,7 @@ In the 17th IEEE International Conference On Trust, Security And Privacy In Comp
 2. __Menghao Zhang__, Jun Bi, Jiasong Bai, Yangyang Wang. 
 DoS Attack Defense Framework for SDN Infrastructure (针对SDN基础设施的拒绝服务攻击防护框架).
 <!-- 针对SDN基础设施的拒绝服务攻击防护框架 (./papers/针对SDN基础设施的拒绝服务攻击防护框架.pdf)-->
-In Journal of Southeast University（Natural Science Edition), Jinan, Shandong, China, November 20-24, 2017 (*In Chinese*)
+In Journal of Southeast University (Natural Science Edition), Jinan, Shandong, China, November 20-24, 2017 (*In Chinese*)
 1. __Menghao Zhang__, Jun Bi, Jiasong Bai, Zhao Dong, Yongbin Li, Zhaogeng Li.
 [FTGuard: A Priority-Aware Strategy Against the Flow Table Overflow Attack in SDN](./papers/SIGCOMM2017-Poster-FTGuard.pdf).
 In **SIGCOMM** Posters and Demos, Los Angeles, CA, USA, August 22–24, 2017 [[code](https://github.com/zhangmenghao/FTGuard)]
@@ -283,21 +292,23 @@ In **SIGCOMM** Posters and Demos, Los Angeles, CA, USA, August 22–24, 2017 [[c
 
 
 ## Research Grants
-* Verification of a Certain Technology and Its Applications in National Internet Infrastructure (国家互联网基础设施某技术及应用验证)", Key Member, National Science and Technology Major Project of China (国家科技重大专项2025ZD1500100), 2025.12-2028.12
-<!-- * Research on Automated Diagnosis Technology for Performance Abnormalities in Collective Communication Library (异构混训场景下集合通信库性能异常自动化诊断技术)", __PI__, Huawei-Beihang Joint Lab (华为异构融合OS技术合作项目TC20251209030), 2026.1-2026.12 -->
-<!-- * "Research on Optimization of AI Network Infrastructure Oriented to DeepSeek MOE Model (面向DeepSeek类MOE模型的AI网络基础设施优化研究)", __PI__, Tencent (腾讯校企合作项目), 2025.12-2016.12 -->
-* "Research on wide-area RDMA routing and transmission optimization (广域RDMA协议路由传输优化研究)", __PI__, the Open Research Fund of State Key Laboratory of Internet Architecture (互联网体系结构全国重点实验室重点课题HLW2025ZD01), 2025.12-2028.12
-* "Research on the Elastic Migration Capability of Collective Communication in LLM System (大模型系统集合通信弹性迁移能力研究)", __PI__, CCF Ant Research Foundation(CCF-蚂蚁科研基金2025122312790), 2025.12-2026.12
-<!-- * "Research on Transmission Path Optimization for Collective Communication in Heterogeneous Interconnected Topologies (异构互联拓扑下集合通信算子传输路径决策优化研究)", __PI__, Huawei-Beihang Joint Lab (北航-华为关键软件联合实验室项目TC20220105488-2025-03), 2025.9-2026.9 -->
-<!-- * "Research on Runtime Fast Fault Recovery Techniques in LLM Training Scenarios (大模型训练场景下运行时快速故障恢复技术研究)", __PI__, ByteDance (字节跳动合作项目CT20250430105673), 2025.5-2026.5 -->
-* "Intelligent Computing System for Integration and Optimization of Domestic Heterogeneous Acceleration Cards (面向国产异构加速卡集成与优化的智能计算系统)", Key Member, National Key Research and Development Program (国家重点研发计划2024YFB4505604), 2024.12-2027.11
-<!-- * "Development of Software Upgrade Version Management for Satellites (星群软件在线升级版本管理研制)", __PI__, Beijing Institute of Control Engineering (北京控制工程研究所), 2025.1-2025.12 -->
-<!-- * "Research on Automated Diagnosis Technology for RDMA Network Performance Abnormalities Under Collective Communications (集合通信场景下RDMA⽹络性能异常⾃动化诊断技术研究)", __PI__, Huawei-Beihang Joint Lab (华为异构融合OS技术合作项目TC20241130020), 2025.1-2025.12 -->
-* "Research on Malicious Traffic Detection System Based on Programmable Data Plane (基于可编程数据平面的恶意流量检测系统研究)", __PI__, National Natural Science Foundation of China (国家自然科学基金青年项目62402025), 2025.1-2027.12
-<!-- * "Research on Fast Fault Recovery and Communication Recovery Technologies for Large-scale AI Training Clusters (面向大规模AI训练集群的快速故障恢复与通信恢复技术研究)", __PI__, Huawei-Beihang Joint Lab (华为-北航关键软件联合实验室项目TC20220105488-2024-02), 2024.8-2025.7 -->
-* "Migration and Verification of Open Source LLMs to Domestic Software and Hardware (国产开源大模型向国产软硬件的迁移验证)", __Co-PI__, Beijing Science and Technology Plan Project (北京市科技计划项目Z231100010323013), 2024.5-2025.12
-* "Research on Network Architecture of Large-Scale Distributed Deep Learning Training Cluster based on Optical Interconnection (基于光互连的大规模分布式深度学习训练集群的架构方案研究)", __PI__, China Postdoctoral Science Foundation (中国博士后科学基金资助项目2022M720202), 2022.8-2023.12
-* "Research on High-Performance Network Security Situation Awareness System in Data Center (数据中心高性能网络安全态势感知系统研究)", __PI__, Beijing Postdoctoral Research Foundation (北京市博士后工作经费资助2022-ZZ-078), 2022.3-2023.12
+* Research on Key Technologies of High-Performance Collective Communication in Intelligent Computing Networks for Large Model Training and Inference Systems (面向大模型训推系统的智算网络高性能集合通信关键技术研究), Key Member (任务负责人), Key Program of the Joint Fund for Enterprise Innovation and Development of the National Natural Science Foundation of China (国家自然科学基金企业创新发展联合基金重点项目U26B20122), 2027.1-2030.12
+* Research and Verification on Key Technologies of Novel Computing Routing and Forwarding in 6G Bearer Networks for AI (面向AI的6G承载网新型算力路由和转发关键技术研究与验证), Key Member (任务负责人), National Science and Technology Major Project of China (国家科技重大专项2026ZD1313600), 2026.11-2029.10
+<!-- * Verification of a Certain Technology and Its Applications in National Internet Infrastructure (国家互联网基础设施某技术及应用验证), Key Member (子课题负责人), National Science and Technology Major Project of China (国家科技重大专项2025ZD1500100), 2025.12-2028.12 -->
+<!-- * Research on Automated Diagnosis Technology for Performance Abnormalities in Collective Communication Library (异构混训场景下集合通信库性能异常自动化诊断技术)", PI (项目负责人), Huawei-Beihang Joint Lab (华为异构融合OS技术合作项目TC20251209030), 2026.1-2026.12 -->
+<!-- * "Research on Optimization of AI Network Infrastructure Oriented to DeepSeek MOE Model (面向DeepSeek类MOE模型的AI网络基础设施优化研究)", PI (项目负责人), Tencent (腾讯校企合作项目), 2025.12-2016.12 -->
+* Research on wide-area RDMA routing and transmission optimization (广域RDMA协议路由传输优化研究), PI (项目负责人), the Open Research Fund of State Key Laboratory of Internet Architecture (互联网体系结构全国重点实验室重点课题HLW2025ZD01), 2025.12-2028.12
+* Research on the Elastic Migration Capability of Collective Communication in LLM System (大模型系统集合通信弹性迁移能力研究), PI（项目负责人）, CCF Ant Research Foundation(CCF-蚂蚁科研基金2025122312790), 2025.12-2026.12
+<!-- * Research on Transmission Path Optimization for Collective Communication in Heterogeneous Interconnected Topologies (异构互联拓扑下集合通信算子传输路径决策优化研究), PI (项目负责人), Huawei-Beihang Joint Lab (北航-华为关键软件联合实验室项目TC20220105488-2025-03), 2025.9-2026.9 -->
+<!-- * Research on Runtime Fast Fault Recovery Techniques in LLM Training Scenarios (大模型训练场景下运行时快速故障恢复技术研究), PI（项目负责人）, ByteDance (字节跳动合作项目CT20250430105673), 2025.5-2026.5 -->
+* Intelligent Computing System for Integration and Optimization of Domestic Heterogeneous Acceleration Cards (面向国产异构加速卡集成与优化的智能计算系统), Key Member (项目骨干), National Key Research and Development Program of China (国家重点研发计划2024YFB4505604), 2024.12-2027.11
+<!-- * Development of Software Upgrade Version Management for Satellites (星群软件在线升级版本管理研制), PI（项目负责人）, Beijing Institute of Control Engineering (北京控制工程研究所), 2025.1-2025.12 -->
+<!-- * Research on Automated Diagnosis Technology for RDMA Network Performance Abnormalities Under Collective Communications (集合通信场景下RDMA⽹络性能异常⾃动化诊断技术研究), PI (项目负责人), Huawei-Beihang Joint Lab (华为异构融合OS技术合作项目TC20241130020), 2025.1-2025.12 -->
+* Research on Malicious Traffic Detection System Based on Programmable Data Plane (基于可编程数据平面的恶意流量检测系统研究), PI（项目负责人）, National Natural Science Foundation of China (国家自然科学基金青年项目62402025), 2025.1-2027.12
+<!-- * Research on Fast Fault Recovery and Communication Recovery Technologies for Large-scale AI Training Clusters (面向大规模AI训练集群的快速故障恢复与通信恢复技术研究), PI (项目负责人), Huawei-Beihang Joint Lab (华为-北航关键软件联合实验室项目TC20220105488-2024-02), 2024.8-2025.7 -->
+* Migration and Verification of Open Source LLMs to Domestic Software and Hardware (国产开源大模型向国产软硬件的迁移验证), Co-PI（执行负责人）, Beijing Science and Technology Plan Project (北京市科技计划项目Z231100010323013), 2024.5-2025.12
+* Research on Network Architecture of Large-Scale Distributed Deep Learning Training Cluster based on Optical Interconnection (基于光互连的大规模分布式深度学习训练集群的架构方案研究), PI (项目负责人), China Postdoctoral Science Foundation (中国博士后科学基金资助项目2022M720202), 2022.8-2023.12
+* Research on High-Performance Network Security Situation Awareness System in Data Center (数据中心高性能网络安全态势感知系统研究), PI (项目负责人), Beijing Postdoctoral Research Foundation (北京市博士后工作经费资助2022-ZZ-078), 2022.3-2023.12
 
 
 
