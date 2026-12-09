@@ -45,6 +45,9 @@ Group Github: [https://github.com/Networked-System-and-Security-Group](https://g
 ## Publications ([Google Scholar](https://scholar.google.com/citations?user=fv-p85gAAAAJ&hl=zh-CN))
 (# indicates that I am the corresponding author)
 #### Selected Publications
+27. Mingjun Zhang, Xiaohe Hu, __Menghao Zhang#__, Ziteng Chen, Yanmin Jia, Yan Zhang, Da Liu, Qing Chen, Fangzheng Jiao, Jun Chen, He Liu, Aohan Zeng, Shuaixing Duan, Ruya Gu, Yang Jing, Bowen Han, Wei Chen, Wenqi Xie, Jinlong Hou, Yuan Cheng, Hongzhou Zhang, Bohua Xu, Ran Pang, Mingwei Xu, Chunming Hu.
+Enabling Efficient, Reliable and Observable Collective Communication Library in Large-scale GPU Training Clusters.
+In the 24th USENIX Symposium on Networked Systems Design and Implementation (**NSDI**), Providence, RI, USA, May 11-13, 2027 (*<font color='red'>CCF-A</font>, full paper acceptance ratio: 77/578 =13.3%, top conference in Networked System*) [[code](https://github.com/sii-research/VCCL/)] [[arXiv preprint arXiv:2510.00991](https://arxiv.org/pdf/2510.00991)]
 45. Jinyi Xia, __Menghao Zhang#__, Mingyu Yan, Jiaquan Yi, Xiaolong Xiang, Shucan Yang, Jianhao Fu, Fakang Wang, Xiaohe Hu, Renyu Yang, Chunming Hu.
 FTCCL: Efficient Network Failure Recovery for LLM Training via Process Decoupling.
 In the 46th IEEE International Conference on Computer Communications (**INFOCOM**), Honolulu, Hawaii, USA, May 24-27, 2027 (*<font color='red'>CCF-A</font>, full paper acceptance ratio: 400/2388=16.8%*)
@@ -99,9 +102,6 @@ In the 45th IEEE International Conference on Computer Communications (**INFOCOM*
 28. Ziteng Chen, __Menghao Zhang__, Jiahao Cao, Xuzheng Chen, Qiyang Peng, Shicheng Wang, Guanyu Li, Mingwei Xu.
 [Janus: Enabling Expressive and Efficient ACLs in High-speed RDMA Clouds](./papers/NDSS2026-Janus.pdf).
 In the 33rd Network and Distributed System Security Symposium (**NDSS**), San Diego, CA, USA, February 23-27, 2026 (*<font color='red'>CCF-A</font>, top conference in Security*) [[code](https://github.com/czt8888/janus-bf3)]
-27. Mingjun Zhang, Xiaohe Hu, __Menghao Zhang#__, Ziteng Chen, Yanmin Jia, Yan Zhang, Da Liu, Qing Chen, Fangzheng Jiao, Jun Chen, He Liu, Aohan Zeng, Shuaixing Duan, Ruya Gu, Yang Jing, Bowen Han, Wei Chen, Wenqi Xie, Jinlong Hou, Yuan Cheng, Hongzhou Zhang, Bohua Xu, Mingwei Xu, Chunming Hu.
-[An Efficient, Reliable and Observable Collective Communication Library in Large-scale GPU Training Clusters](https://arxiv.org/pdf/2510.00991).
-arXiv preprint arXiv:2510.00991, October 1, 2025 [[code](https://github.com/sii-research/VCCL/)]
 26. Yihui Zhang, Han Shen, Renyu Yang, Di Tian, Yuxi Luo, __Menghao Zhang__, Li Li, Chunming Hu, Tianyu Wo, Chengru Song, Jin Ouyang.
 [Cauchy: A Cost-Efficient LLM Serving System through Adaptive Heterogeneous Deployment](./papers/SoCC2025-Cauchy.pdf).
 In the 16th edition of the annual ACM Symposium on Cloud Computing (**SoCC**), Virtual Conference, November 19-21, 2025 (*CCF-B*)
