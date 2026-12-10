@@ -56,7 +56,7 @@ Towards Optimal Execution Plan for Cross-DC LLM Training.
 In the 46th IEEE International Conference on Computer Communications (**INFOCOM**), Honolulu, Hawaii, USA, May 24-27, 2027 (*<font color='red'>CCF-A</font>, full paper acceptance ratio: 400/2388=16.8%*)
 43. Yucheng Li, __Menghao Zhang#__, Jingyuan Zhu, Zeqi Lai, Jian Xu, Tianyu Wo, Chunming Hu.
 SATDISSEM: An Autonomous, State-Aware Large File Dissemination Mechanism in Satellite Network.
-In the 46th IEEE International Conference on Computer Communications (**INFOCOM**), Honolulu, Hawaii, USA, May 24-27, 2027 (*<font color='red'>CCF-A</font>, full paper acceptance ratio: 400/2388=16.8%*)
+In the 46th IEEE International Conference on Computer Communications (**INFOCOM**), Honolulu, Hawaii, USA, May 24-27, 2027 (*<font color='red'>CCF-A</font>, full paper acceptance ratio: 400/2388=16.8%*) [[code](https://github.com/Networked-System-and-Security-Group/SATDISSEM)]
 42. Yuxuan Chen, __Menghao Zhang#__, Jingyuan Zhu, Yuan Yang, Xiao Li, Fangzheng Jiao, Shicheng Wang, Chunming Hu, Mingwei Xu.
 [Vedrfolnir: Diagnosing RDMA Network Performance Anomalies in Collective Communications](./papers/TON2026-Vedrfolnir.pdf).
 In IEEE/ACM Transactions on Networking (**TON**), vol. 34, pp. 7981-7994, October 2026 (*<font color='red'>CCF-A</font>, SCI Impact Factor 3.315, top journal in Computer Networks*) [[code](https://github.com/Networked-System-and-Security-Group/Vedrfolnir/tree/TON26)]
