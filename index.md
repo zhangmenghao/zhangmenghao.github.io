@@ -50,7 +50,7 @@ Enabling Efficient, Reliable and Observable Collective Communication Library in 
 In the 24th USENIX Symposium on Networked Systems Design and Implementation (**NSDI**), Providence, RI, USA, May 11-13, 2027 (*<font color='red'>CCF-A</font>, full paper acceptance ratio: 77/578 =13.3%, top conference in Networked System*) [[code](https://github.com/sii-research/VCCL/)] [[arXiv preprint arXiv:2510.00991](https://arxiv.org/pdf/2510.00991)]
 45. Jinyi Xia, __Menghao Zhang#__, Mingyu Yan, Jiaquan Yi, Xiaolong Xiang, Shucan Yang, Jianhao Fu, Fakang Wang, Xiaohe Hu, Renyu Yang, Chunming Hu.
 FTCCL: Efficient Network Failure Recovery for LLM Training via Process Decoupling.
-In the 46th IEEE International Conference on Computer Communications (**INFOCOM**), Honolulu, Hawaii, USA, May 24-27, 2027 (*<font color='red'>CCF-A</font>, full paper acceptance ratio: 400/2388=16.8%*)
+In the 46th IEEE International Conference on Computer Communications (**INFOCOM**), Honolulu, Hawaii, USA, May 24-27, 2027 (*<font color='red'>CCF-A</font>, full paper acceptance ratio: 400/2388=16.8%*) [[code](https://github.com/Networked-System-and-Security-Group/FTCCL)]
 44. Haotian Deng, Xuebin Song, __Menghao Zhang#__, Yuan Yang, Junhao Dong.
 Towards Optimal Execution Plan for Cross-DC LLM Training.
 In the 46th IEEE International Conference on Computer Communications (**INFOCOM**), Honolulu, Hawaii, USA, May 24-27, 2027 (*<font color='red'>CCF-A</font>, full paper acceptance ratio: 400/2388=16.8%*)
