@@ -14,7 +14,7 @@ I got my Ph.D. Degree at Department of Computer Science and Technology, Tsinghua
 From Feb., 2019 to Jul. 2019, I worked as a visiting scholar at Department of Computer Science and Engineering, Texas A&M University, under the supervision of [Prof. Guofei Gu](http://faculty.cs.tamu.edu/guofei/).
 
 Broadly, I mainly engaged in cutting-edge research in the fields of __computer networks, networked systems, LLM systems and network security__, with a long-term focus on enhancing the efficiency, security and reliability of networked systems in the face of rapidly growing network traffic and multifaceted application demands, especially in this exciting era of artificial general intelligence.
-Over the course of my career, I have published over 60 papers in esteemed conferences and journals such as SIGCOMM, NSDI, EuroSys, ATC, CCS, NDSS, Security, INFOCOM, ICNP, JSAC, TON, TDSC, TIFS, TPDS, with one of them earned the __Best Paper Award Nomination at IEEE INFOCOM 2021__. My recent research interests including:
+Over the course of my career, I have published over 60 papers in esteemed conferences and journals such as SIGCOMM, NSDI, ATC, EuroSys, CCS, NDSS, Security, INFOCOM, ICNP, JSAC, TON, TDSC, TIFS, TPDS, with one of them earned the __Best Paper Award Nomination at IEEE INFOCOM 2021__. My recent research interests including:
 * Programmable Network (e.g., SDN, NFV, P4, DPDK, eBPF);
 * High-Performance Networking (e.g., RDMA, SmartNIC, DPU);
 * Distributed systems for LLM (e.g., NCCL, LLM Training/Inference Systems and AI Infrastructure);
@@ -293,7 +293,7 @@ In **SIGCOMM** Posters and Demos, Los Angeles, CA, USA, August 22–24, 2017 [[c
 
 ## Research Grants
 * Research on Key Technologies of High-Performance Collective Communication in Intelligent Computing Networks for Large Model Training and Inference Systems (面向大模型训推系统的智算网络高性能集合通信关键技术研究), Key Member (任务负责人), Key Program of the Joint Fund for Enterprise Innovation and Development of the National Natural Science Foundation of China (国家自然科学基金企业创新发展联合基金重点项目U26B20122), 2027.1-2030.12
-* Research and Verification on Key Technologies of Novel Computing Routing and Forwarding in 6G Bearer Networks for AI (面向AI的6G承载网新型算力路由和转发关键技术研究与验证), Key Member (任务负责人), National Science and Technology Major Project of China (国家科技重大专项2026ZD1313600), 2026.11-2029.10
+* Research and Verification on Key Technologies of Novel Computing Routing and Forwarding in 6G Bearer Networks for AI (面向AI的6G承载网新型算力路由和转发关键技术研究与验证), Key Member (子任务负责人), National Science and Technology Major Project of China (国家科技重大专项2026ZD1313600), 2026.11-2029.10
 * Verification of a Certain Technology and Its Applications in National Internet Infrastructure (国家互联网基础设施某技术及应用验证), Key Member (子课题负责人), National Science and Technology Major Project of China (国家科技重大专项2025ZD1500100), 2025.12-2028.12
 <!-- * Research on Automated Diagnosis Technology for Performance Abnormalities in Collective Communication Library (异构混训场景下集合通信库性能异常自动化诊断技术)", PI (项目负责人), Huawei-Beihang Joint Lab (华为异构融合OS技术合作项目TC20251209030), 2026.1-2026.12 -->
 <!-- * "Research on Optimization of AI Network Infrastructure Oriented to DeepSeek MOE Model (面向DeepSeek类MOE模型的AI网络基础设施优化研究)", PI (项目负责人), Tencent (腾讯校企合作项目), 2025.12-2016.12 -->
